@@ -1,0 +1,15 @@
+feature,train_test,validation,december_chart,classification
+load_id,Available,Available,Missing,Excluded (Identifier)
+pickup,Available,Available,Available,Available (High-cardinality / 8 unseen in val)
+delivery,Available,Available,Available,Available (High-cardinality / 8 unseen in val)
+pickup_lat,Available,Available,Derivable,Derivable (Deterministic city->coord lookup)
+pickup_lon,Available,Available,Derivable,Derivable (Deterministic city->coord lookup)
+delivery_lat,Available,Available,Derivable,Derivable (Deterministic city->coord lookup)
+delivery_lon,Available,Available,Derivable,Derivable (Deterministic city->coord lookup)
+distance,Available,Available,Available,Available
+equipment,Available,Available,Available,Available
+weight,"Available (300 nulls, 292 neg)","Available (165 nulls, 145 neg)",Available,Requires cleaning (abs/null handling)
+date,Available,Available,Available,Available (Derive calendar/cyclical features)
+market_index,Available (374 nulls),Available (249 nulls),Missing,Potentially unsafe/Missing in Dec chart; regime shift
+quote_signal,Available,Available,Missing,Missing in Dec chart; investigate utility vs schema mismatch
+posted_rate,Available (Target),Missing (Target),Missing (Target),Target variable

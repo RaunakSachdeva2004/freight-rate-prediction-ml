@@ -1,0 +1,9 @@
+city,lat,lon,region,val_pickup_count,val_delivery_count,nearest_train_city,dist_to_nearest_train_miles
+Allentown,40.01684,-73.80889,Northeast,90,81,New York,0.89
+Charlotte,34.65272,-81.47202,Southeast,88,88,Savannah,86.23
+Chicago,40.512,-86.86737,Midwest_East,75,104,Dayton,78.9
+Jackson,32.07771,-90.92587,South_Central,118,75,New Orleans,80.52
+Knoxville,36.25725,-86.02539,Southeast,93,77,Cincinnati,74.76
+Laredo,25.5,-97.22681,South_Central,89,106,Corpus Christi,230.2
+Norfolk,37.12278,-75.87106,Southeast,88,84,Richmond,83.68
+San Diego,32.00929,-116.89598,West,84,107,Bakersfield,89.27
