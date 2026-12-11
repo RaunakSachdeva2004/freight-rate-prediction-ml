@@ -1,0 +1,4 @@
+equipment,count,share_pct,mean_actual_rate,mean_pred_rate,rate_mae,rate_rmse,rate_mape,rate_wape,rate_r2,rpm_mae,rpm_rmse,mean_bias_pred_minus_actual,median_bias_pred_minus_actual,underpred_pct
+Dry Van,2745,56.56,2240.16,2228.38,104.16,618.55,4.81,4.65,0.8163,0.1035,0.578,-11.78,11.26,38.03
+Flatbed,918,18.92,2429.68,2454.06,120.24,639.29,5.28,4.95,0.8305,0.0978,0.4405,24.38,18.68,28.32
+Reefer,1190,24.52,2660.37,2617.13,119.83,715.9,5.56,4.5,0.8129,0.1121,0.6132,-43.23,-6.09,56.47

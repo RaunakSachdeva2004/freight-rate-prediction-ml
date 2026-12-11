@@ -1,0 +1,3 @@
+direction,count,pct,mean_abs_error,median_abs_error,gt_500_count,gt_1000_count
+underprediction (pred < actual),1976,40.72,151.9,23.95,39,39
+overprediction (pred > actual),2877,59.28,82.98,35.34,37,25
