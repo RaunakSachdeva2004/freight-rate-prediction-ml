@@ -1,0 +1,297 @@
+{
+  "created_utc": "2026-12-11T05:52:38Z",
+  "train_time_sec": 2.658,
+  "train_rows": 48000,
+  "n_features": 42,
+  "train_actual_rate_stats": {
+    "count": 48000,
+    "min": 57.22,
+    "p01": 327.1688,
+    "p05": 599.7385,
+    "p25": 1251.555,
+    "median": 2030.76,
+    "mean": 2373.9807,
+    "std": 1486.4778,
+    "p75": 3330.75,
+    "p95": 4953.7665,
+    "p99": 5972.834,
+    "max": 25533.0
+  },
+  "train_insample_pred_rate_stats": {
+    "count": 48000,
+    "min": 182.226,
+    "p01": 344.9128,
+    "p05": 613.404,
+    "p25": 1260.9312,
+    "median": 2031.1068,
+    "mean": 2345.3122,
+    "std": 1352.6276,
+    "p75": 3318.7722,
+    "p95": 4893.3148,
+    "p99": 5790.647,
+    "max": 7435.8356
+  },
+  "phase3_cv_validation": {
+    "mean_across_sep_oct": {
+      "rate_mae": 107.04,
+      "rate_rmse": 631.175,
+      "rate_mape": 4.682,
+      "rate_wape": 4.475,
+      "rate_r2": 0.82883,
+      "rpm_mae": 0.10195,
+      "rpm_rmse": 0.53525
+    },
+    "sep_2025": {
+      "train_rows": 38477,
+      "val_rows": 4670,
+      "rate_mae": 103.4975,
+      "rate_rmse": 615.7226,
+      "rate_mape": 4.2071,
+      "rate_wape": 4.301,
+      "rate_r2": 0.83662,
+      "rpm_mae": 0.09776,
+      "rpm_rmse": 0.50755
+    },
+    "oct_2025": {
+      "train_rows": 43147,
+      "val_rows": 4853,
+      "rate_mae": 110.5831,
+      "rate_rmse": 646.6281,
+      "rate_mape": 5.1563,
+      "rate_wape": 4.6482,
+      "rate_r2": 0.82104,
+      "rpm_mae": 0.10614,
+      "rpm_rmse": 0.56296
+    }
+  },
+  "external_validation_predictions": {
+    "output_file": "validation_predictions.csv",
+    "rate_stats": {
+      "count": 12000,
+      "min": 186.287,
+      "p01": 342.4879,
+      "p05": 619.0318,
+      "p25": 1274.2084,
+      "median": 2035.0379,
+      "mean": 2354.9754,
+      "std": 1353.4651,
+      "p75": 3353.3302,
+      "p95": 4903.2997,
+      "p99": 5737.149,
+      "max": 6819.8757
+    },
+    "rpm_stats": {
+      "count": 12000,
+      "min": 1.6706,
+      "p01": 1.7556,
+      "p05": 1.8381,
+      "p25": 1.9954,
+      "median": 2.1459,
+      "mean": 2.1858,
+      "std": 0.262,
+      "p75": 2.3296,
+      "p95": 2.6878,
+      "p99": 2.9839,
+      "max": 3.4302
+    },
+    "n_nonfinite": 0,
+    "n_nonpositive": 0
+  },
+  "december_chart_predictions": {
+    "output_file": "data/december_chart_inputs.csv",
+    "rate_stats": {
+      "count": 31,
+      "min": 823.388,
+      "p01": 823.7652,
+      "p05": 824.6561,
+      "p25": 826.4013,
+      "median": 830.7686,
+      "mean": 833.0652,
+      "std": 6.4737,
+      "p75": 838.8827,
+      "p95": 842.9087,
+      "p99": 842.9957,
+      "max": 843.0176
+    },
+    "rpm_stats": {
+      "count": 31,
+      "min": 2.2872,
+      "p01": 2.2882,
+      "p05": 2.2907,
+      "p25": 2.2956,
+      "median": 2.3077,
+      "mean": 2.3141,
+      "std": 0.018,
+      "p75": 2.3302,
+      "p95": 2.3414,
+      "p99": 2.3417,
+      "max": 2.3417
+    },
+    "n_nonfinite": 0,
+    "n_nonpositive": 0,
+    "daily_predictions": [
+      {
+        "date": "2025-12-01",
+        "predicted_rate": 826.4543,
+        "predicted_rpm": 2.29571
+      },
+      {
+        "date": "2025-12-02",
+        "predicted_rate": 830.4981,
+        "predicted_rpm": 2.30694
+      },
+      {
+        "date": "2025-12-03",
+        "predicted_rate": 838.1461,
+        "predicted_rpm": 2.32818
+      },
+      {
+        "date": "2025-12-04",
+        "predicted_rate": 843.0176,
+        "predicted_rpm": 2.34172
+      },
+      {
+        "date": "2025-12-05",
+        "predicted_rate": 840.2941,
+        "predicted_rpm": 2.33415
+      },
+      {
+        "date": "2025-12-06",
+        "predicted_rate": 831.3555,
+        "predicted_rpm": 2.30932
+      },
+      {
+        "date": "2025-12-07",
+        "predicted_rate": 825.1784,
+        "predicted_rpm": 2.29216
+      },
+      {
+        "date": "2025-12-08",
+        "predicted_rate": 826.2663,
+        "predicted_rpm": 2.29518
+      },
+      {
+        "date": "2025-12-09",
+        "predicted_rate": 830.5503,
+        "predicted_rpm": 2.30708
+      },
+      {
+        "date": "2025-12-10",
+        "predicted_rate": 838.0693,
+        "predicted_rpm": 2.32797
+      },
+      {
+        "date": "2025-12-11",
+        "predicted_rate": 842.9445,
+        "predicted_rpm": 2.34151
+      },
+      {
+        "date": "2025-12-12",
+        "predicted_rate": 840.0608,
+        "predicted_rpm": 2.3335
+      },
+      {
+        "date": "2025-12-13",
+        "predicted_rate": 831.2118,
+        "predicted_rpm": 2.30892
+      },
+      {
+        "date": "2025-12-14",
+        "predicted_rate": 825.2604,
+        "predicted_rpm": 2.29239
+      },
+      {
+        "date": "2025-12-15",
+        "predicted_rate": 826.3483,
+        "predicted_rpm": 2.29541
+      },
+      {
+        "date": "2025-12-16",
+        "predicted_rate": 830.4809,
+        "predicted_rpm": 2.30689
+      },
+      {
+        "date": "2025-12-17",
+        "predicted_rate": 837.9992,
+        "predicted_rpm": 2.32778
+      },
+      {
+        "date": "2025-12-18",
+        "predicted_rate": 842.8728,
+        "predicted_rpm": 2.34131
+      },
+      {
+        "date": "2025-12-19",
+        "predicted_rate": 839.6899,
+        "predicted_rpm": 2.33247
+      },
+      {
+        "date": "2025-12-20",
+        "predicted_rate": 830.7686,
+        "predicted_rpm": 2.30769
+      },
+      {
+        "date": "2025-12-21",
+        "predicted_rate": 824.6669,
+        "predicted_rpm": 2.29074
+      },
+      {
+        "date": "2025-12-22",
+        "predicted_rate": 825.754,
+        "predicted_rpm": 2.29376
+      },
+      {
+        "date": "2025-12-23",
+        "predicted_rate": 830.249,
+        "predicted_rpm": 2.30625
+      },
+      {
+        "date": "2025-12-24",
+        "predicted_rate": 837.8308,
+        "predicted_rpm": 2.32731
+      },
+      {
+        "date": "2025-12-25",
+        "predicted_rate": 842.7047,
+        "predicted_rpm": 2.34085
+      },
+      {
+        "date": "2025-12-26",
+        "predicted_rate": 839.5224,
+        "predicted_rpm": 2.33201
+      },
+      {
+        "date": "2025-12-27",
+        "predicted_rate": 830.7686,
+        "predicted_rpm": 2.30769
+      },
+      {
+        "date": "2025-12-28",
+        "predicted_rate": 823.388,
+        "predicted_rpm": 2.28719
+      },
+      {
+        "date": "2025-12-29",
+        "predicted_rate": 824.6452,
+        "predicted_rpm": 2.29068
+      },
+      {
+        "date": "2025-12-30",
+        "predicted_rate": 829.7829,
+        "predicted_rpm": 2.30495
+      },
+      {
+        "date": "2025-12-31",
+        "predicted_rate": 838.243,
+        "predicted_rpm": 2.32845
+      }
+    ]
+  },
+  "scorer_result": {
+    "command": "python score.py --predictions validation_predictions.csv --december-predictions data/december_chart_inputs.csv",
+    "returncode": 0,
+    "stdout": "Validated 12,000 final predictions.\nValidated 31 fixed December predictions.\nCreated chart: C:\\CODE PLAYGROUND\\PROJECTS\\INTERNSHIP\\ML INTERNSHIP\\scorer_results\\candidate_december.png\nFinal validation metrics are calculated by Spotter after submission.",
+    "chart_path": "scorer_results/candidate_december.png",
+    "chart_bytes": 95598
+  }
+}
